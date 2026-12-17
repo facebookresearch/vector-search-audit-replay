@@ -1,0 +1,30 @@
+{
+  "first_round": {
+    "flagged": 186,
+    "units": 336
+  },
+  "pooled": {
+    "flagged": 255,
+    "units": 487
+  },
+  "pooled_not_verified": {
+    "flagged": 190,
+    "units": 327
+  },
+  "pooled_verified": {
+    "flagged": 65,
+    "units": 160
+  },
+  "widening": {
+    "flagged": 69,
+    "units": 151
+  },
+  "widening_not_verified": {
+    "flagged": 15,
+    "units": 27
+  },
+  "widening_verified": {
+    "flagged": 54,
+    "units": 124
+  }
+}
